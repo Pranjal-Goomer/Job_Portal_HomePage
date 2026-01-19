@@ -1,0 +1,170 @@
+pranjalgoomer@Mac WEB % git --version                                      
+git version 2.50.1 (Apple Git-155)
+pranjalgoomer@Mac WEB % git config --global user.name "Pranjal-Goomer"     
+pranjalgoomer@Mac WEB % git config --global user.email "pranjalgoomer2006@gmail.com"
+pranjalgoomer@Mac WEB % git init
+Initialized empty Git repository in /Users/pranjalgoomer/Desktop/WEB/.git/
+pranjalgoomer@Mac WEB % git add index.html
+pranjalgoomer@Mac WEB % git reset index.html
+pranjalgoomer@Mac WEB % git add index.html 
+pranjalgoomer@Mac WEB % git commit -m "my first commit"
+[main (root-commit) 9869028] my first commit
+ 1 file changed, 120 insertions(+)
+ create mode 100644 index.html
+pranjalgoomer@Mac WEB % git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+pranjalgoomer@Mac WEB % git add .
+pranjalgoomer@Mac WEB % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .DS_Store
+        new file:   hello.png
+        modified:   index.html
+
+pranjalgoomer@Mac WEB % git diff
+pranjalgoomer@Mac WEB % git add .
+pranjalgoomer@Mac WEB % git diff
+pranjalgoomer@Mac WEB % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .DS_Store
+        new file:   hello.png
+        modified:   index.html
+
+pranjalgoomer@Mac WEB % git diff --staged
+diff --git a/.DS_Store b/.DS_Store
+new file mode 100644
+index 0000000..2e15c9b
+Binary files /dev/null and b/.DS_Store differ
+diff --git a/hello.png b/hello.png
+new file mode 100644
+index 0000000..24712d7
+Binary files /dev/null and b/hello.png differ
+diff --git a/index.html b/index.html
+index 049fb69..1210e3a 100644
+--- a/index.html
++++ b/index.html
+@@ -27,6 +27,12 @@
+            <!-- <a href="#github">GITHUB</a> -->
+          </article>
+:
+diff --git a/.DS_Store b/.DS_Store
+new file mode 100644
+index 0000000..2e15c9b
+Binary files /dev/null and b/.DS_Store differ
+diff --git a/hello.png b/hello.png
+new file mode 100644
+index 0000000..24712d7
+Binary files /dev/null and b/hello.png differ
+diff --git a/index.html b/index.html
+index 049fb69..1210e3a 100644
+--- a/index.html
++++ b/index.html
+@@ -27,6 +27,12 @@
+            <!-- <a href="#github">GITHUB</a> -->
+          </article>
+:
+diff --git a/.DS_Store b/.DS_Store
+new file mode 100644
+index 0000000..2e15c9b
+Binary files /dev/null and b/.DS_Store differ
+diff --git a/hello.png b/hello.png
+new file mode 100644
+index 0000000..24712d7
+Binary files /dev/null and b/hello.png differ
+diff --git a/index.html b/index.html
+index 049fb69..1210
+
+pranjalgoomer@Mac WEB % git diff      
+diff --git a/index.html b/index.html
+index 1210e3a..6b3be0b 100644
+--- a/index.html
++++ b/index.html
+@@ -93,7 +93,8 @@
+             <li>JAVASCRIPT</li>
+         </ol>
+     </section>
+-
++<h3>Prashant</h3>
++    
+     <hr>
+ 
+     <section>
+pranjalgoomer@Mac WEB % git branch "login"
+pranjalgoomer@Mac WEB % git branch "product"
+pranjalgoomer@Mac WEB % git branch 
+  login
+* main
+  product
+pranjalgoomer@Mac WEB % git checkout "product"
+A       .DS_Store
+A       hello.png
+M       index.html
+Switched to branch 'product'
+pranjalgoomer@Mac WEB % git branch
+  login
+  main
+* product
+pranjalgoomer@Mac WEB % git merge master
+merge: master - not something we can merge
+pranjalgoomer@Mac WEB % git merge main
+Already up to date.
+pranjalgoomer@Mac WEB % git log
+commit 9869028a48a3d1609cefb9f0b46c4946046f19d6 (HEAD -> product, main, login)
+Author: Pranjal-Goomer <pranjalgoomer2006@gmail.com>
+Date:   Thu Jan 15 10:17:25 2026 +0530
+
+    my first commit
+pranjalgoomer@Mac WEB % git add .
+pranjalgoomer@Mac WEB % git commit -m "second commit"
+[product e727b53] second commit
+ 3 files changed, 10 insertions(+), 1 deletion(-)
+ create mode 100644 .DS_Store
+ create mode 100644 hello.png
+pranjalgoomer@Mac WEB % git add .
+pranjalgoomer@Mac WEB % git commit -m "third commit"
+[product 0508752] third commit
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+pranjalgoomer@Mac WEB % git commit
+On branch product
+nothing to commit, working tree clean
+pranjalgoomer@Mac WEB % git log
+commit 05087528119a0e65bb10e406f9812de1d7aeaacf (HEAD -> product)
+Author: Pranjal-Goomer <pranjalgoomer2006@gmail.com>
+Date:   Thu Jan 15 10:59:39 2026 +0530
+
+    third commit
+
+commit e727b530e46f2a76aa6cc777b9967d7760463002
+Author: Pranjal-Goomer <pranjalgoomer2006@gmail.com>
+Date:   Thu Jan 15 10:58:54 2026 +0530
+
+    second commit
+
+commit 9869028a48a3d1609cefb9f0b46c4946046f19d6 (main, login)
+Author: Pranjal-Goomer <pranjalgoomer2006@gmail.com>
+Date:   Thu Jan 15 10:17:25 2026 +0530
+:
+
+
+Revert "third commit"
+
+This reverts commit 05087528119a0e65bb10e406f9812de1d7aeaacf.
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch product
+# Changes to be committed:
+#       modified:   index.html
+#
+~                                                                                                                                     
+~                                                                                                                                     
+~                                                                                                                                     
+~                                                                                                                                     
+"~/Desktop/WEB/.git/COMMIT_EDITMSG" 11L, 297B                                                                                 
